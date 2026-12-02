@@ -48,6 +48,8 @@
 
 
 * Awesome-Embodied-AI-Job (具身智能招贤榜): [Repo](https://github.com/StarCycle/Awesome-Embodied-AI-Job/tree/main)
+
+* [BotsTest](https://botstest.com/) 提供具身智能学习路线和机器人资源目录，可按任务查找模型、数据集与评测基准，并通过机型页回到规格出处。
   
 * 社区:
   * DeepTimber Robotics Innovations Community, 深木科研交流社区: [website](https://gamma.app/public/DeepTimber-Robotics-Innovations-Community-A-Community-for-Multi-m-og0uv8mswl1a3q7?mode=doc)
